@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avaliação Prática de SQL</title>
+
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/sql/sql.min.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header class="topo">
+      <h1>Avaliação Prática de SQL (PostgreSQL)</h1>
+      <p id="status-sistema">Aguardando identificação do aluno...</p>
+    </header>
+
+    <!-- Etapa 1: Identificação e validação do código -->
+    <section id="tela-identificacao" class="card">
+      <h2>Identificação</h2>
+      <p>Informe seu nome completo e o código da prova para carregar o ambiente e as questões.</p>
+
+      <div class="campo">
+        <label for="input-nome">Nome completo</label>
+        <input type="text" id="input-nome" placeholder="Ex.: Maria Clara Silva" autocomplete="off" />
+      </div>
+
+      <div class="campo">
+        <label for="input-codigo">Código da prova</label>
+        <input type="text" id="input-codigo" placeholder="Ex.: SQL-001" autocomplete="off" />
+      </div>
+
+      <button type="button" id="btn-iniciar">Validar Código e Iniciar Prova</button>
+      <p id="mensagem-validacao" class="mensagem-erro"></p>
+    </section>
+
+    <!-- Etapa 2: Ambiente da prova -->
+    <section id="area-prova" style="display: none;">
+      <div class="barra-aluno">
+        <span><strong>Aluno:</strong> <span id="exibir-nome"></span></span>
+        <span><strong>Código:</strong> <span id="exibir-codigo"></span></span>
+        <button type="button" id="btn-resetar-banco">Resetar Banco de Dados</button>
+      </div>
+
+      <div id="lista-questoes"></div>
+
+      <div class="rodape-envio">
+        <button type="button" id="btn-enviar-prova">Finalizar e Enviar Respostas</button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
