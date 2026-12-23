@@ -1,6 +1,6 @@
 import { PGlite } from "https://cdn.jsdelivr.net/npm/@electric-sql/pglite/dist/index.js";
 
-const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbw8ArW5AujPNDLSZQVagggVxDcxq4lwynEC9n8Wuld4LT8Ew4PGGLMUOXkG3L579OhR/exec";
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzDTsppuDLM-Y69O-tkF5iyT7c2SBbUDYnbIVAgfV5HQrPgndChPzXq8E7RjxoysUT7/exec";
 const STORAGE_KEY = "rascunho_prova_sql";
 
 // Todos os tipos de log habilitados
